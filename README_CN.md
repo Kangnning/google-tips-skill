@@ -31,11 +31,11 @@
 
 ## 安装
 
-把整个目录作为 skill 放到你的 agent 的 skills 目录即可，标准结构：
+本仓库托管 agent skill **`google-ai-tips-2026`**（skill 名与仓库名不同：仓库叫 `google-tips-skill`，装进 agent 后 skill 名以 `SKILL.md` frontmatter 为准）。把整个目录作为 skill 放到你的 agent 的 skills 目录即可，标准结构：
 
 ```
-google-ai-tips-2026-skill/
-├── SKILL.md
+google-tips-skill/            # GitHub 仓库（本仓库）
+├── SKILL.md                  # skill 名：google-ai-tips-2026
 └── references/tips.md
 ```
 

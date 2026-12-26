@@ -2,7 +2,7 @@
 
 A general-purpose agent skill packaging a curated set of **14 practical workflows** from Google's official *70 best AI tips and prompts of 2026* (2026-12-21), each with a Chinese step-by-step template.
 
-- No personal data, no账号依赖 — plain Markdown, works with any agent framework that reads `SKILL.md`.
+- No personal data, no account dependency — plain Markdown, works with any agent framework that reads `SKILL.md`.
 - Read on demand: `SKILL.md` holds a topic index; full details live in `references/tips.md`.
 
 ## Contents
@@ -31,11 +31,11 @@ A general-purpose agent skill packaging a curated set of **14 practical workflow
 
 ## Install
 
-Copy or install the folder as a skill; the standard layout is:
+This repo hosts the agent skill **`google-ai-tips-2026`** (repo name ≠ skill name: the repo is `google-tips-skill`; after installation the skill is known by the name in the `SKILL.md` frontmatter). Copy or install the folder as a skill; the standard layout is:
 
 ```
-google-ai-tips-2026-skill/
-├── SKILL.md
+google-tips-skill/            # GitHub repo (this repo)
+├── SKILL.md                  # skill name: google-ai-tips-2026
 └── references/tips.md
 ```
 
