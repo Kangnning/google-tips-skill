@@ -1,5 +1,5 @@
 ---
-name: google-ai-tips-2026
+name: google-tips-skill
 description: Google 2026 官方 70 条 AI 指南中精选的 14 条通用 AI 实用玩法与中文提示词模板（编程 Agent/MCP、异步开发、文件切片、搜索监控、订阅审计、审稿、Markdown 协作、账号安全、本地模型、Notebook 录音、AI Studio 原型、表格批量调研、旅行对比、截图防诈骗）。当用户询问 AI 实用技巧、可复制的提示词模板、Google 70 条指南，或想查某条玩法怎么做时读取 references/tips.md。
 ---
 

@@ -31,11 +31,11 @@ A general-purpose agent skill packaging a curated set of **14 practical workflow
 
 ## Install
 
-This repo hosts the agent skill **`google-ai-tips-2026`** (repo name ≠ skill name: the repo is `google-tips-skill`; after installation the skill is known by the name in the `SKILL.md` frontmatter). Copy or install the folder as a skill; the standard layout is:
+This repo hosts the agent skill of the same name, **`google-tips-skill`**. Copy or install the folder as a skill; the standard layout is:
 
 ```
-google-tips-skill/            # GitHub repo (this repo)
-├── SKILL.md                  # skill name: google-ai-tips-2026
+google-tips-skill/
+├── SKILL.md                  # skill name: google-tips-skill
 └── references/tips.md
 ```
 
