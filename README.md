@@ -39,6 +39,36 @@ google-tips-skill/
 └── references/tips.md
 ```
 
+## Use with OpenAI Agents SDK
+
+The OpenAI Agents SDK (Python) supports SKILL.md natively and can load this skill straight from the repo.
+
+> As of 2027-01-01 this is merged to the SDK's main branch (PR #7007); install from GitHub until a tagged release ships.
+
+```bash
+pip install "git+https://github.com/openai/openai-agents-python.git@main"
+```
+
+```python
+import asyncio
+from agents import Agent, Runner, Skill
+from agents.skills import GitSource
+
+async def main():
+    tips = await Skill.from_git(
+        GitSource.github("Kangnning/google-tips-skill"),
+        ref="main",
+        allow_resources=True,  # lets the agent read references/tips.md
+    )
+    agent = Agent(name="AI Tips Helper", instructions="Answer in Chinese", skills=[tips])
+    result = await Runner.run(agent, "How do I audit my Gmail subscriptions with AI?")
+    print(result.final_output)
+
+asyncio.run(main())
+```
+
+This skill ships no scripts, so `allow_scripts` is not needed. Requires `OPENAI_API_KEY`.
+
 Chinese README: [`README_CN.md`](README_CN.md)
 
 License: MIT
